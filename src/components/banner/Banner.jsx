@@ -19,7 +19,7 @@ function Banner() {
             visually appealing, responsive, and user-friendly websites and
             applications.
           </p>
-          {/* <button
+          <button
             type="button"
             className=" border-none outline-none mt-10 border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter "
           >
@@ -29,14 +29,8 @@ function Banner() {
             >
               Resume
             </a>
-          </button> */}
-          <a
-            href={process.env.PUBLIC_URL + "/resume.pdf"}
-            className="border-none outline-none mt-6 inline-block border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter"
-            download="YourName_Resume.pdf"
-          >
-            Resume
-          </a>
+          </button>
+       
           <div className="">
             <SocialMedia />
           </div>
