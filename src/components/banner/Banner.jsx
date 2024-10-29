@@ -24,7 +24,7 @@ function Banner() {
             className=" border-none outline-none mt-10 border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter "
           >
             <a
-              href={process.env.PUBLIC_URL + "/resume.pdf"}
+              href="/resume.pdf"
               download="Sonjoy_Resume.pdf"
             >
               Resume
