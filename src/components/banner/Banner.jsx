@@ -4,6 +4,7 @@ import img1 from "../../assets/images/pic-1.png";
 import SocialMedia from "../social-media/SocialMedia";
 
 function Banner() {
+  // console.log(Resume);
   return (
     <div className="w-full text-white bg-[#171D32] px-6 lg:px-24">
       <div className=" flex justify-between md:mx-10  pt-10">
@@ -23,7 +24,7 @@ function Banner() {
             type="button"
             className=" border-none outline-none mt-10 border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter "
           >
-            <a href="/resume.pdf" download="Sonjoy_Resume.pdf">
+            <a href="/resume-one.pdf" download="Sonjoy_Resume.pdf">
               Resume
             </a>
           </button>
