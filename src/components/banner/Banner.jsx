@@ -4,7 +4,6 @@ import img1 from "../../assets/images/pic-1.png";
 import SocialMedia from "../social-media/SocialMedia";
 
 function Banner() {
-  // console.log(Resume);
   return (
     <div className="w-full text-white bg-[#171D32] px-6 lg:px-24">
       <div className=" flex justify-between md:mx-10  pt-10">
@@ -20,7 +19,7 @@ function Banner() {
             visually appealing, responsive, and user-friendly websites and
             applications.
           </p>
-          <button
+          {/* <button
             type="button"
             className=" border-none outline-none mt-10 border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter "
           >
@@ -30,7 +29,14 @@ function Banner() {
             >
               Resume
             </a>
-          </button>
+          </button> */}
+          <a
+            href={process.env.PUBLIC_URL + "/resume.pdf"}
+            className="border-none outline-none mt-6 inline-block border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter"
+            download="YourName_Resume.pdf"
+          >
+            Resume
+          </a>
           <div className="">
             <SocialMedia />
           </div>
