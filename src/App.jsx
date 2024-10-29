@@ -1,10 +1,13 @@
 import React from "react";
-import Hello from "./components/Hello";
+import Home from "./pages/home/Home";
+import Toast from "./components/toast-message/Toast";
+
 
 function App() {
   return (
     <>
-      <Hello />
+      <Toast bottomRight="bottom-right" />
+      <Home />
     </>
   );
 }
