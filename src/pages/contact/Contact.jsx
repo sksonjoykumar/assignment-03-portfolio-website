@@ -4,30 +4,30 @@ import { toast } from "react-toastify";
 
 function Contact() {
   // onSubmit function
- const onSubmit = async (event) => {
-   event.preventDefault();
-   const form = event.target; // Get the form element
-   const formData = new FormData(form);
+  const onSubmit = async (event) => {
+    event.preventDefault();
+    const form = event.target; // Get the form element
+    const formData = new FormData(form);
 
-   formData.append("access_key", "47a51157-b6da-4653-8851-bd8e8dad0d11");
+    formData.append("access_key", "47a51157-b6da-4653-8851-bd8e8dad0d11");
 
-   const object = Object.fromEntries(formData);
-   const json = JSON.stringify(object);
+    const object = Object.fromEntries(formData);
+    const json = JSON.stringify(object);
 
-   const res = await fetch("https://api.web3forms.com/submit", {
-     method: "POST",
-     headers: {
-       "Content-Type": "application/json",
-       Accept: "application/json",
-     },
-     body: json,
-   }).then((res) => res.json());
+    const res = await fetch("https://api.web3forms.com/submit", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json",
+      },
+      body: json,
+    }).then((res) => res.json());
 
-   if (res.success) {
-     toast.success("Successfully Submitted!");
-     form.reset(); // Reset the form fields after successful submission
-   }
- };
+    if (res.success) {
+      toast.success("Successfully Submitted!");
+      form.reset(); // Reset the form fields after successful submission
+    }
+  };
 
   return (
     <div
@@ -40,8 +40,8 @@ function Contact() {
             Contact With <span className="text-[#00ABF1]">Me</span>
           </h1>
 
-          <div className="grid gap-10 grid-cols-1 md:grid-cols-2 my-10 justify-around">
-            <div className="left max-w-md mt-4">
+          <div className="grid  md:gap-10 grid-cols-1 md:grid-cols-2 my-10 justify-around">
+            <div className="left max-w-md mt-4 order-2 md:order-1">
               <div className="mt-4">
                 <h1 className=" text-3xl lg:text-[2.7rem] font-kaushan bg-gradient-to-r from-[#FF014F] to-[#00ABF1] inline-block text-transparent bg-clip-text">
                   Let's talk
@@ -77,7 +77,7 @@ function Contact() {
                 </p>
               </div>
             </div>
-            <div className="right">
+            <div className="right order-1 md:order-2">
               <form onSubmit={onSubmit}>
                 {/* Name */}
                 <label

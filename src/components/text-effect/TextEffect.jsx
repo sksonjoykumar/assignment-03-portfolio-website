@@ -24,7 +24,7 @@ function TextEffect({ texts }) {
         setIsForward(true);
         setIndex((prev) => prev & texts.length);
       }
-    }, 50);
+    }, 100);
 
     return () => clearInterval(interval);
   }, [endValue, isForward, index, texts]);
