@@ -73,7 +73,7 @@ function Contact() {
 
               <div className="mt-2">
                 <p className="text-sm text-gray-300 font-inter">
-                  ©2024 sonjoy kumar. All rights reserved
+                  ©Copyright 2024 sonjoy kumar. All rights reserved
                 </p>
               </div>
             </div>
