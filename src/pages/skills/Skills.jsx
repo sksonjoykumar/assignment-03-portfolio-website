@@ -19,6 +19,7 @@ import {
   SiRedux,
   SiVitess,
 } from "react-icons/si";
+import SkillBar from "./SkillBar";
 
 // Custom Vercel Icon as a fallback
 const VercelIcon = () => (
@@ -71,16 +72,6 @@ const skills = {
   ],
 };
 
-// SkillBar Component
-function SkillBar({ skill, icon }) {
-  return (
-    <div className="mb-4 hover:scale-105 transition-all duration-500 cursor-pointer flex items-center gap-3">
-      <span className="text-3xl">{icon}</span>
-      <span className="text-white font-medium">{skill}</span>
-    </div>
-  );
-}
-
 // Skills Component
 function Skills() {
   return (
@@ -91,7 +82,7 @@ function Skills() {
             My <span className="text-[#00ABF1]">Skills</span>
           </h1>
         </div>
-        <div className="grid sm:grid-cols-2 md:grid-cols-3 gap-10 mt-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-10 mt-8">
           {/* Coding Skills Section */}
           <div>
             <h3 className="text-2xl font-semibold mb-4">Coding Skills</h3>
