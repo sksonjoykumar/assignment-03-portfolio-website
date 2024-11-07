@@ -19,6 +19,7 @@ import {
   SiRedux,
   SiVitess,
 } from "react-icons/si";
+import { IoIosGitMerge } from "react-icons/io";
 import SkillBar from "./SkillBar";
 
 // Custom Vercel Icon as a fallback
@@ -48,6 +49,7 @@ const skills = {
     { name: "Redux", icon: <SiRedux color="#7A50BE" /> },
   ],
   tools: [
+    { name: "Git", icon: <IoIosGitMerge color="#DF523C" /> },
     { name: "GitHub", icon: <FaGithub className="text-gray-300" /> },
     { name: "Firebase", icon: <SiFirebase className="text-yellow-500" /> },
     { name: "Figma", icon: <FaFigma className="text-pink-500" /> },
