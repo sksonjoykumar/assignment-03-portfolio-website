@@ -41,11 +41,6 @@ function Navbar() {
               </Link>
             </li>
             <li className="hover:text-[#00ABF1] transition-all duration-200">
-              <Link smooth to="#education">
-                Education
-              </Link>
-            </li>
-            <li className="hover:text-[#00ABF1] transition-all duration-200">
               <Link smooth to="#skills">
                 Skills
               </Link>
@@ -53,6 +48,11 @@ function Navbar() {
             <li className="hover:text-[#00ABF1] transition-all duration-200">
               <Link smooth to="#projects">
                 Projects
+              </Link>
+            </li>
+            <li className="hover:text-[#00ABF1] transition-all duration-200">
+              <Link smooth to="#education">
+                Education
               </Link>
             </li>
             <li className="hover:text-[#00ABF1] transition-all duration-200">
@@ -98,11 +98,6 @@ function Navbar() {
                   </Link>
                 </li>
                 <li className="hover:text-[#00ABF1] transition-all duration-200">
-                  <Link smooth to="#education" onClick={handleShowMenu}>
-                    Education
-                  </Link>
-                </li>
-                <li className="hover:text-[#00ABF1] transition-all duration-200">
                   <Link smooth to="#skills" onClick={handleShowMenu}>
                     Skills
                   </Link>
@@ -110,6 +105,11 @@ function Navbar() {
                 <li className="hover:text-[#00ABF1] transition-all duration-200">
                   <Link smooth to="#projects" onClick={handleShowMenu}>
                     Projects
+                  </Link>
+                </li>
+                <li className="hover:text-[#00ABF1] transition-all duration-200">
+                  <Link smooth to="#education" onClick={handleShowMenu}>
+                    Education
                   </Link>
                 </li>
                 <li className="hover:text-[#00ABF1] transition-all duration-200">
