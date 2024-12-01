@@ -3,6 +3,7 @@ import project1 from "../../assets/images/shopping.png";
 import project2 from "../../assets/images/writing.png";
 import project3 from "../../assets/images/travel.png";
 import project4 from "../../assets/images/coffee-shop.png";
+import project5 from "../../assets/images/netflix.png";
 
 const projectsData = {
   ecommerceProject: [
@@ -62,6 +63,21 @@ const projectsData = {
       },
       demo: "https://coffeeshopbd.vercel.app/",
       sourceCode: "https://github.com/sksonjoykumar/coffee-shopbd",
+    },
+  ],
+  netflixClone: [
+    {
+      title: "Netflix Clone",
+      img: project5,
+      description: {
+        a: "Firebase Authentication for seamless sign-up and login.",
+        b: "Firestore Database to store user information",
+        c: `Categories like "Popular on Netflix," "Blockbuster Movies," "Only on Netflix," etc., displayed as horizontal carousels.`,
+        d: "Dedicated page to play movie trailers embedded via YouTube. and Displays information about the video, such as release date, name, and type.",
+        e: "Fully responsive across all devices, ensuring a consistent user experience.",
+      },
+      demo: "https://netflix-clone-pi-murex.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/netflix-clone",
     },
   ],
 };
@@ -203,6 +219,49 @@ function Projects() {
             </div>
           ))}
           {projectsData.coffeeShop.map((item, index) => (
+            <div
+              key={index}
+              className="border p-6 rounded-md shadow-sm border-[#00adf173]"
+            >
+              <img
+                src={item.img}
+                alt={item.title}
+                className="rounded-md object-cover hover:scale-105 cursor-pointer transition-all duration-300 opacity-60 hover:opacity-90"
+              />
+              <div className="mt-2">
+                <h3 className="text-xl font-inter font-semibold text-[#00ABF1]">
+                  {item.title}
+                </h3>
+                <h2 className="font-semibold font-inter mt-1">Features</h2>
+                <ul className="text-sm mt-1 text-gray-300 ml-4">
+                  <li className=" list-disc mt-1">{item.description.a}</li>
+                  <li className=" list-disc mt-1">{item.description.b}</li>
+                  <li className=" list-disc mt-1">{item.description.c}</li>
+                  <li className=" list-disc mt-1">{item.description.d}</li>
+                  <li className=" list-disc mt-1">{item.description.e}</li>
+                </ul>
+                <div className="button mt-5 flex gap-4 justify-between">
+                  <button
+                    type="button"
+                    className="border border-[#00adf173] text-base hover:bg-[#00adf1ab] transition-all duration-300 py-1.5 px-3 rounded-md"
+                  >
+                    <a href={item.demo} target="blank">
+                      Live Demo
+                    </a>
+                  </button>
+                  <button
+                    type="button"
+                    className="border border-[#00adf173] text-base hover:bg-[#00adf1ab] transition-all duration-300 py-1.5 px-3 rounded-md"
+                  >
+                    <a href={item.sourceCode} target="blank">
+                      Source Code
+                    </a>
+                  </button>
+                </div>
+              </div>
+            </div>
+          ))}
+          {projectsData.netflixClone.map((item, index) => (
             <div
               key={index}
               className="border p-6 rounded-md shadow-sm border-[#00adf173]"
