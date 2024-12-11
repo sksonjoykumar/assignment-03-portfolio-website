@@ -1,6 +1,7 @@
 import React from "react";
 import SocialMedia from "../../components/social-media/SocialMedia";
 import { toast } from "react-toastify";
+import { motion } from "framer-motion";
 
 function Contact() {
   // onSubmit function
@@ -36,12 +37,22 @@ function Contact() {
     >
       <div className="pt-10">
         <div className="xl:mx-20">
-          <h1 className="text-center text-white font-inter font-semibold text-3xl ">
+          <motion.h1
+            className="text-center text-white font-inter font-semibold text-3xl "
+            initial={{ opacity: 0, y: -30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 1 }}
+          >
             Contact With <span className="text-[#00ABF1]">Me</span>
-          </h1>
+          </motion.h1>
 
           <div className="grid  md:gap-10 grid-cols-1 md:grid-cols-2 my-10 justify-around">
-            <div className="left max-w-md mt-4 order-2 md:order-1">
+            <motion.div
+              className="left max-w-md mt-4 order-2 md:order-1"
+              initial={{ opacity: 0, x: -30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7, delay: 1.1 }}
+            >
               <div className="mt-4">
                 <h1 className=" text-3xl lg:text-[2.7rem] font-kaushan bg-gradient-to-r from-[#FF014F] to-[#00ABF1] inline-block text-transparent bg-clip-text">
                   Let's talk
@@ -76,8 +87,13 @@ function Contact() {
                   ©Copyright 2024 sonjoy kumar. All rights reserved
                 </p>
               </div>
-            </div>
-            <div className="right order-1 md:order-2">
+            </motion.div>
+            <motion.div
+              className="right order-1 md:order-2"
+              initial={{ opacity: 0, x: 30 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7, delay: 1.1 }}
+            >
               <form onSubmit={onSubmit}>
                 {/* Name */}
                 <label
@@ -133,7 +149,7 @@ function Contact() {
                   Submit
                 </button>
               </form>
-            </div>
+            </motion.div>
           </div>
         </div>
       </div>

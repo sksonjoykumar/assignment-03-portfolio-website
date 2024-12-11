@@ -21,6 +21,7 @@ import {
 } from "react-icons/si";
 import { IoIosGitMerge } from "react-icons/io";
 import SkillBar from "./SkillBar";
+import { motion } from "framer-motion";
 
 // Custom Vercel Icon as a fallback
 const VercelIcon = () => (
@@ -86,28 +87,40 @@ function Skills() {
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-10 mt-8">
           {/* Coding Skills Section */}
-          <div>
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.5 }}
+          >
             <h3 className="text-2xl font-semibold mb-4">Coding Skills</h3>
             {skills.coding.map((skill, index) => (
               <SkillBar key={index} skill={skill.name} icon={skill.icon} />
             ))}
-          </div>
+          </motion.div>
 
           {/* Essential Tools Section */}
-          <div>
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 0.5 }}
+          >
             <h3 className="text-2xl font-semibold mb-4">Essential Tools</h3>
             {skills.tools.map((skill, index) => (
               <SkillBar key={index} skill={skill.name} icon={skill.icon} />
             ))}
-          </div>
+          </motion.div>
 
           {/* Professional Skills Section */}
-          <div>
+          <motion.div
+            initial={{ opacity: 0, x: -30 }}
+            animate={{ opacity: 1, x: 0 }}
+            transition={{ duration: 0.6, delay: 0.8 }}
+          >
             <h3 className="text-2xl font-semibold mb-4">Professional Skills</h3>
             {skills.professional.map((skill, index) => (
               <SkillBar key={index} skill={skill.name} icon={skill.icon} />
             ))}
-          </div>
+          </motion.div>
         </div>
       </div>
     </div>

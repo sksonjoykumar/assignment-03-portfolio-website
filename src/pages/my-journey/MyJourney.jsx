@@ -1,4 +1,5 @@
 import React from "react";
+import { motion } from "framer-motion";
 
 // Education Data and Experience Data
 const journeyData = {
@@ -63,36 +64,54 @@ function MyJourney() {
     >
       <div className="pt-10 pb-7 text-white rounded-lg max-w-5xl mx-auto ">
         <div className="heading">
-          <h1 className="text-center text-white font-inter font-semibold text-3xl ">
+          <motion.h1
+            className="text-center text-white font-inter font-semibold text-3xl "
+            initial={{ opacity: 0, y: -30 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.5, delay: 1 }}
+          >
             My <span className="text-[#00ABF1]">Journey</span>
-          </h1>
+          </motion.h1>
         </div>
         <div className="grid gap-10 mt-10 grid-cols-1 ">
           <div className="">
-            <h3 className="text-2xl font-semibold mb-4 font-outfit">
+            <motion.h3
+              className="text-2xl font-semibold mb-4 font-outfit"
+              initial={{ opacity: 0, x: -20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7, delay: 0.8 }}
+            >
               Education
-            </h3>
+            </motion.h3>
             {/* Education Data */}
-            {journeyData.education.map((item, index) => (
-              <div className="mb-6 cursor-pointer" key={index}>
-                <div className="flex justify-between mb-2">
-                  <span className="text-blue-500 font-medium">{item.year}</span>
-                </div>
-                <div className="border border-blue-500 p-4 rounded-lg h-auto md:h-40 shadow-sm">
-                  <h4 className="text-white text-lg font-semibold">
-                    {item.institution}
-                  </h4>
-                  <p className="text-sm text-gray-300">{item.location}</p>
-                  <h4 className="text-gray-300 text-md font-semibold mt-1">
-                    {item.title}
-                  </h4>
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ duration: 0.7, delay: 0.9 }}
+            >
+              {journeyData.education.map((item, index) => (
+                <div className="mb-6 cursor-pointer" key={index}>
+                  <div className="flex justify-between mb-2">
+                    <span className="text-blue-500 font-medium">
+                      {item.year}
+                    </span>
+                  </div>
+                  <div className="border border-blue-500 p-4 rounded-lg h-auto md:h-40 shadow-sm">
+                    <h4 className="text-white text-lg font-semibold">
+                      {item.institution}
+                    </h4>
+                    <p className="text-sm text-gray-300">{item.location}</p>
+                    <h4 className="text-gray-300 text-md font-semibold mt-1">
+                      {item.title}
+                    </h4>
 
-                  <p className="text-gray-400 text-base mt-1">
-                    {item.description}
-                  </p>
+                    <p className="text-gray-400 text-base mt-1">
+                      {item.description}
+                    </p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </motion.div>
           </div>
           {/* <div className="">
             <h3 className="text-2xl font-semibold mb-4">Experience</h3>
