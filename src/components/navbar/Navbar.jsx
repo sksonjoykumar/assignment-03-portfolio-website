@@ -3,7 +3,7 @@ import { HashLink as Link } from "react-router-hash-link";
 import { HiOutlineBars3BottomLeft } from "react-icons/hi2";
 import { IoClose } from "react-icons/io5";
 import "./navbar.css";
-import { NavLink } from "react-router-dom";
+
 
 function Navbar() {
   const [showMenu, setShowMenu] = useState(false);
