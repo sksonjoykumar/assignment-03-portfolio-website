@@ -93,7 +93,7 @@ const projectsData = {
         d: "Fetches and displays coin details and market charts for selected cryptocurrencies.",
         e: "Includes a description and a line chart showing market trends.",
       },
-      demo: "https://crypto-tracker-je7oiydem-sonjoykumars-projects.vercel.app/",
+      demo: "https://crypto-tracker-app-snowy.vercel.app/",
       sourceCode: "https://github.com/sksonjoykumar/crypto-app",
     },
   ],
