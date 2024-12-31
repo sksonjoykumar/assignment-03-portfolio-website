@@ -1,0 +1,115 @@
+import project1 from "../../assets/images/shopping.png";
+import project2 from "../../assets/images/writing.png";
+import project3 from "../../assets/images/travel.png";
+import project4 from "../../assets/images/coffee-shop.png";
+import project5 from "../../assets/images/netflix.png";
+import project6 from "../../assets/images/crypto.png";
+import project7 from "../../assets/images/enginner.png";
+
+// projectsData
+export const projectsData = {
+  ecommerceProject: [
+    {
+      title: "Shopping",
+      img: project1,
+      description: {
+        a: "Users can browse all the pages and search product easily.",
+        b: "Users can add items to their cart, adjust quantities, and manage their orders efficiently.",
+        c: "Registered users can manage their profiles, track orders, and save favorite products for later.",
+        d: "A login and sign-up form for user authentication, ensuring secure access to personal accounts.",
+        e: "Dynamic product pages with detailed information on each item.",
+      },
+      demo: "https://shopping-app-blue-one.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/shopping-app",
+    },
+  ],
+  blogProject: [
+    {
+      title: "Writing",
+      img: project2,
+      description: {
+        a: "Secure sign-up and sign-in functionality using Firebase authentication.",
+        b: "Users can create, update, and delete blogs. Each blog is associated with specific categories and tags.",
+        c: "Firebase Firestore is used to store and retrieve blog data in real time, providing immediate updates as content is added or removed.",
+        d: "Users can explore blogs based on categories and tags for an organized reading experience.",
+        e: "Manages the application’s state, handling authentication, blog data, and more.",
+      },
+      demo: "https://react-blog-51950.web.app/",
+      sourceCode: "https://github.com/sksonjoykumar/blog-app",
+    },
+  ],
+  engineerBooking: [
+    {
+      title: "Engineer Hiring",
+      img: project7,
+      description: {
+        a: "Find Engineers by Specialty: Browse engineers categorized by their field of expertise.",
+        b: "Engineer Details: View profiles of engineers with detailed information and availability.",
+        c: `Booking System: Users can navigate to a booking page for each engineer.`,
+        d: "Responsive Design: Fully optimized for desktop and mobile devices.",
+        e: "Dynamic Filtering: Filter engineers by specialty dynamically.",
+      },
+      demo: "https://engineers-hiring-bd.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/engineers-hiring",
+    },
+  ],
+  travelProject: [
+    {
+      title: "Travel",
+      img: project3,
+      description: {
+        a: "A clean and responsive navigation bar that allows users to easily navigate through different sections of the app.",
+        b: "A captivating hero section that grabs the attention of users with stunning visuals and an inspiring travel call-to-action.",
+        c: "A curated list of travel places presented in an engaging and user-friendly format, making it easy for users to discover popular travel spots.",
+        d: "A footer with essential information and links for quick access to social media, contact information, and more.",
+      },
+      demo: "https://travel-gilt-two.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/travel",
+    },
+  ],
+  coffeeShop: [
+    {
+      title: "Coffee Shop",
+      img: project4,
+      description: {
+        a: "Sign in with Google using Firebase Authentication.",
+        b: "View a range of coffee products with descriptions, pricing, and details.",
+        c: "Add products to a cart, manage quantities, and view a total price summary.",
+        d: "Optimized for mobile and desktop use, ensuring accessibility across devices.",
+        e: "Implemented with React Router, including Scroll Restoration and a Not Found page for undefined routes.",
+      },
+      demo: "https://coffeeshopbd.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/coffee-shopbd",
+    },
+  ],
+  netflixClone: [
+    {
+      title: "Netflix Clone",
+      img: project5,
+      description: {
+        a: "Firebase Authentication for seamless sign-up and login.",
+        b: "Firestore Database to store user information",
+        c: `Categories like "Popular on Netflix," "Blockbuster Movies," "Only on Netflix," etc., displayed as horizontal carousels.`,
+        d: "Dedicated page to play movie trailers embedded via YouTube. and Displays information about the video, such as release date, name, and type.",
+        e: "Fully responsive across all devices, ensuring a consistent user experience.",
+      },
+      demo: "https://netflix-clone-pi-murex.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/netflix-clone",
+    },
+  ],
+  cryptoTracker: [
+    {
+      title: "CryptoTracker",
+      img: project6,
+      description: {
+        a: "Manages global state for cryptocurrency data, including coins, loading, errors, pagination, and search functionality.",
+        b: "Uses the fetchData utility to fetch data from the CoinGecko API.",
+        c: `Displays detailed information about a selected cryptocurrency.`,
+        d: "Fetches and displays coin details and market charts for selected cryptocurrencies.",
+        e: "Includes a description and a line chart showing market trends.",
+      },
+      demo: "https://crypto-tracker-app-snowy.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/crypto-app",
+    },
+  ],
+};
