@@ -5,6 +5,7 @@ import project4 from "../../assets/images/coffee-shop.png";
 import project5 from "../../assets/images/netflix.png";
 import project6 from "../../assets/images/crypto.png";
 import project7 from "../../assets/images/enginner.png";
+import project8 from "../../assets/images/newshub.png";
 
 // projectsData
 export const projectsData = {
@@ -110,6 +111,21 @@ export const projectsData = {
       },
       demo: "https://crypto-tracker-app-snowy.vercel.app/",
       sourceCode: "https://github.com/sksonjoykumar/crypto-app",
+    },
+  ],
+  newsHub: [
+    {
+      title: "World Top News",
+      img: project8,
+      description: {
+        a: "Dynamic Navigation: Explore news categories like USA, World, Politics, Business, Tech, Entertainment, Travel, and Sports.",
+        b: "Context API Integration: Manages global state for news data, loading indicators, and error handling.",
+        c: `Pagination: Provides intuitive controls for browsing large datasets efficiently.`,
+        d: "Theming: Includes light and dark modes for better user experience.",
+        e: "Toast Notifications: Alerts users to errors or important updates.",
+      },
+      demo: "https://world-news-hub.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/newsHub.git",
     },
   ],
 };
