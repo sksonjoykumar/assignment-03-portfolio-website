@@ -42,7 +42,7 @@ function Banner() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.7 }}
           >
-            <a href="/resume.pdf" download="Sonjoy_Resume.pdf">
+            <a href="/sonjoy.pdf" download="Sonjoy_Resume.pdf">
               Resume
             </a>
           </motion.button>
