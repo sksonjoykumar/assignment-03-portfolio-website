@@ -6,27 +6,44 @@ import project5 from "../../assets/images/netflix.png";
 import project6 from "../../assets/images/crypto.png";
 import project7 from "../../assets/images/enginner.png";
 import project8 from "../../assets/images/newshub.png";
+import shopco from "../../assets/images/shop-co.png";
 
 // projectsData
 export const projectsData = {
   ecommerceProject: [
     {
-      title: "Shopping",
-      img: project1,
+      title: "E-commerce App",
+      img: shopco,
       description: {
         a: "Users can browse all the pages and search product easily.",
         b: "Users can add items to their cart, adjust quantities, and manage their orders efficiently.",
         c: "Registered users can manage their profiles, track orders, and save favorite products for later.",
         d: "A login and sign-up form for user authentication, ensuring secure access to personal accounts.",
         e: "Dynamic product pages with detailed information on each item.",
+        f: "Product Details Detailed information about each product, with the ability to add to the cart or favorites.",
       },
-      demo: "https://shopping-app-blue-one.vercel.app/",
-      sourceCode: "https://github.com/sksonjoykumar/shopping-app",
+      demo: "https://shop-co-app-mauve.vercel.app/",
+      sourceCode: "https://github.com/sksonjoykumar/shop-co",
     },
   ],
+  // ecommerceProject: [
+  //   {
+  //     title: "Shopping",
+  //     img: project1,
+  //     description: {
+  //       a: "Users can browse all the pages and search product easily.",
+  //       b: "Users can add items to their cart, adjust quantities, and manage their orders efficiently.",
+  //       c: "Registered users can manage their profiles, track orders, and save favorite products for later.",
+  //       d: "A login and sign-up form for user authentication, ensuring secure access to personal accounts.",
+  //       e: "Dynamic product pages with detailed information on each item.",
+  //     },
+  //     demo: "https://shopping-app-blue-one.vercel.app/",
+  //     sourceCode: "https://github.com/sksonjoykumar/shopping-app",
+  //   },
+  // ],
   blogProject: [
     {
-      title: "Writing",
+      title: "Blog App",
       img: project2,
       description: {
         a: "Secure sign-up and sign-in functionality using Firebase authentication.",
@@ -41,7 +58,7 @@ export const projectsData = {
   ],
   engineerBooking: [
     {
-      title: "Engineer Hiring",
+      title: "Engineer Hiring App",
       img: project7,
       description: {
         a: "Find Engineers by Specialty: Browse engineers categorized by their field of expertise.",
@@ -56,7 +73,7 @@ export const projectsData = {
   ],
   travelProject: [
     {
-      title: "Travel",
+      title: "Travel App",
       img: project3,
       description: {
         a: "A clean and responsive navigation bar that allows users to easily navigate through different sections of the app.",
@@ -70,7 +87,7 @@ export const projectsData = {
   ],
   coffeeShop: [
     {
-      title: "Coffee Shop",
+      title: "Coffee Shop App",
       img: project4,
       description: {
         a: "Sign in with Google using Firebase Authentication.",
@@ -85,7 +102,7 @@ export const projectsData = {
   ],
   netflixClone: [
     {
-      title: "Netflix Clone",
+      title: "Netflix Clone App",
       img: project5,
       description: {
         a: "Firebase Authentication for seamless sign-up and login.",
@@ -100,7 +117,7 @@ export const projectsData = {
   ],
   cryptoTracker: [
     {
-      title: "CryptoTracker",
+      title: "CryptoTracker App",
       img: project6,
       description: {
         a: "Manages global state for cryptocurrency data, including coins, loading, errors, pagination, and search functionality.",
@@ -115,7 +132,7 @@ export const projectsData = {
   ],
   newsHub: [
     {
-      title: "World Top News",
+      title: "NewsHub App",
       img: project8,
       description: {
         a: "Dynamic Navigation: Explore news categories like USA, World, Politics, Business, Tech, Entertainment, Travel, and Sports.",

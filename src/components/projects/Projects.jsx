@@ -38,6 +38,7 @@ function Projects() {
                     <li className=" list-disc mt-1">{item.description.b}</li>
                     <li className=" list-disc mt-1">{item.description.c}</li>
                     <li className=" list-disc mt-1">{item.description.d}</li>
+                    <li className=" list-disc mt-1">{item.description.f}</li>
                   </ul>
                   <div className="button mt-5 flex gap-4 justify-between">
                     <button
