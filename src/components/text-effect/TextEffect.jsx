@@ -1,4 +1,5 @@
-import React, { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
+
 
 function TextEffect({ texts }) {
   const [currentText, setCurrentText] = useState("");

@@ -67,13 +67,13 @@ function Contact() {
               <div className="mt-4 border-b pb-8 border-gray-500">
                 <div className="-mb-2">
                   <p className="text-md">
-                    Mobile:{" "}
+                    Mobile:{' '}
                     <span className="text-sm text-gray-200">
-                      +8801750044283
+                      +8801301-910885 or +8801750-044283
                     </span>
                   </p>
                   <p className="text-md">
-                    E-mail:{" "}
+                    E-mail:{' '}
                     <span className="text-sm text-gray-200">
                       sksonjoykumar@gmail.com
                     </span>

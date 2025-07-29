@@ -1,8 +1,7 @@
-import React from "react";
-import TextEffect from "../text-effect/TextEffect";
-import img1 from "../../assets/images/pic-1.png";
-import SocialMedia from "../social-media/SocialMedia";
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
+import img1 from '../../assets/images/pic-1.png';
+import SocialMedia from '../social-media/SocialMedia';
+import TextEffect from '../text-effect/TextEffect';
 
 function Banner() {
   return (
@@ -23,7 +22,7 @@ function Banner() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.6 }}
           >
-            <TextEffect texts={["FrontEnd Developer!"]} />
+            <TextEffect texts={['FrontEnd Developer!']} />
           </motion.h3>
           <motion.p
             className="mt-4 text-base text-gray-300 max-w-xl"

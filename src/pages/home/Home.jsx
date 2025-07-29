@@ -1,11 +1,10 @@
-import React from "react";
-import Navbar from "../../components/navbar/Navbar";
-import Banner from "../../components/banner/Banner";
-import About from "../about/About";
-import Skills from "../skills/Skills";
-import Education from "../my-journey/MyJourney";
-import Projects from "../../components/projects/Projects";
-import Contact from "../contact/Contact";
+import Banner from '../../components/banner/Banner';
+import Navbar from '../../components/navbar/Navbar';
+import Projects from '../../components/projects/Projects';
+import About from '../about/About';
+import Contact from '../contact/Contact';
+import Education from '../my-journey/MyJourney';
+import Skills from '../skills/Skills';
 
 function Home() {
   return (

@@ -1,7 +1,5 @@
-import React from "react";
-import Home from "./pages/home/Home";
-import Toast from "./components/toast-message/Toast";
-
+import Toast from './components/toast-message/Toast';
+import Home from './pages/home/Home';
 
 function App() {
   return (
