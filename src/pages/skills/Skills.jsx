@@ -1,27 +1,31 @@
-import React from "react";
+import { motion } from 'framer-motion';
+import { DiMongodb } from 'react-icons/di';
 import {
-  FaHtml5,
-  FaCss3Alt,
-  FaReact,
-  FaJs,
   FaBootstrap,
-  FaGithub,
-  FaFigma,
   FaChrome,
+  FaCss3Alt,
+  FaFigma,
+  FaGithub,
+  FaHtml5,
+  FaJs,
   FaNodeJs,
-} from "react-icons/fa";
+  FaReact,
+} from 'react-icons/fa';
+import { IoIosGitMerge } from 'react-icons/io';
+import { RiNextjsFill } from 'react-icons/ri';
 import {
-  SiTailwindcss,
+  SiExpress,
   SiFirebase,
-  SiVisualstudiocode,
   SiNetlify,
-  SiVercel,
+  SiPostman,
   SiRedux,
+  SiTailwindcss,
+  SiTypescript,
+  SiVercel,
+  SiVisualstudiocode,
   SiVitess,
-} from "react-icons/si";
-import { IoIosGitMerge } from "react-icons/io";
-import SkillBar from "./SkillBar";
-import { motion } from "framer-motion";
+} from 'react-icons/si';
+import SkillBar from './SkillBar';
 
 // Custom Vercel Icon as a fallback
 const VercelIcon = () => (
@@ -39,39 +43,45 @@ const VercelIcon = () => (
 // Skills Data with Default Icon Colors
 const skills = {
   coding: [
-    { name: "HTML 5", icon: <FaHtml5 className="text-orange-600" /> },
-    { name: "CSS 3", icon: <FaCss3Alt className="text-blue-600" /> },
-    { name: "Bootstrap 5", icon: <FaBootstrap className="text-purple-600" /> },
-    { name: "Tailwind CSS", icon: <SiTailwindcss className="text-teal-400" /> },
-    { name: "JavaScript", icon: <FaJs className="text-yellow-500" /> },
-    { name: "ES6", icon: <FaJs className="text-yellow-500" /> },
-    { name: "OOP", icon: <FaNodeJs className="text-yellow-500" /> },
-    { name: "React JS", icon: <FaReact className="text-blue-400" /> },
-    { name: "Redux", icon: <SiRedux color="#7A50BE" /> },
+    { name: 'JavaScript', icon: <FaJs className="text-yellow-500" /> },
+    { name: 'React JS', icon: <FaReact className="text-blue-400" /> },
+    { name: 'Next JS', icon: <RiNextjsFill className="text-gray-200" /> },
+    { name: 'TypeScript', icon: <SiTypescript className="text-[#3178C6]" /> },
+    { name: 'Node JS', icon: <FaNodeJs className="text-[#54A245]" /> },
+    { name: 'Express JS', icon: <SiExpress className="text-gray-200" /> },
+    { name: 'MongoDB ', icon: <DiMongodb className="text-[#55AD47]" /> },
+    { name: 'ES6', icon: <FaJs className="text-yellow-500" /> },
+    { name: 'OOP', icon: <FaNodeJs className="text-yellow-500" /> },
+    { name: 'Redux', icon: <SiRedux color="#7A50BE" /> },
+    { name: 'Tailwind CSS', icon: <SiTailwindcss className="text-teal-400" /> },
+    { name: 'HTML 5', icon: <FaHtml5 className="text-orange-600" /> },
+    { name: 'CSS 3', icon: <FaCss3Alt className="text-blue-600" /> },
+    { name: 'Bootstrap 5', icon: <FaBootstrap className="text-purple-600" /> },
   ],
   tools: [
-    { name: "Git", icon: <IoIosGitMerge color="#DF523C" /> },
-    { name: "GitHub", icon: <FaGithub className="text-gray-300" /> },
-    { name: "Firebase", icon: <SiFirebase className="text-yellow-500" /> },
-    { name: "Figma", icon: <FaFigma className="text-pink-500" /> },
-    { name: "VS Code", icon: <SiVisualstudiocode className="text-blue-600" /> },
-    { name: "Chrome DevTools", icon: <FaChrome className="text-orange-600" /> },
-    { name: "Vite", icon: <SiVitess color="#6971FF" /> },
+    { name: 'Git', icon: <IoIosGitMerge color="#DF523C" /> },
+    { name: 'GitHub', icon: <FaGithub className="text-gray-300" /> },
+    { name: 'Postman', icon: <SiPostman className="text-[#FF713D]" /> },
+    { name: 'Firebase', icon: <SiFirebase className="text-yellow-500" /> },
+    { name: 'Figma', icon: <FaFigma className="text-pink-500" /> },
+    { name: 'VS Code', icon: <SiVisualstudiocode className="text-blue-600" /> },
+    { name: 'Chrome DevTools', icon: <FaChrome className="text-orange-600" /> },
+    { name: 'Vite', icon: <SiVitess color="#6971FF" /> },
     {
-      name: "Vercel",
+      name: 'Vercel',
       icon: <SiVercel className="text-white" /> || <VercelIcon />,
     },
-    { name: "Netlify", icon: <SiNetlify className="text-teal-500" /> },
+    { name: 'Netlify', icon: <SiNetlify className="text-teal-500" /> },
   ],
   professional: [
-    { name: "Web Design", icon: <FaHtml5 className="text-orange-600" /> },
+    { name: 'Web Design', icon: <FaHtml5 className="text-orange-600" /> },
 
-    { name: "Web Development", icon: <FaCss3Alt className="text-blue-600" /> },
+    { name: 'Web Development', icon: <FaCss3Alt className="text-blue-600" /> },
     {
-      name: "Responsive Development",
+      name: 'Responsive Development',
       icon: <SiTailwindcss className="text-teal-400" />,
     },
-    { name: "UI/UX Design", icon: <FaFigma className="text-pink-500" /> },
+    { name: 'UI/UX Design', icon: <FaFigma className="text-pink-500" /> },
   ],
 };
 
