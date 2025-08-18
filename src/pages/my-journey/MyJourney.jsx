@@ -1,32 +1,31 @@
-import React from "react";
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
 
 // Education Data and Experience Data
 const journeyData = {
   education: [
     {
-      year: "2024 - Present",
-      institution: "Dharmapur Abdul Jabbar Collage",
-      location: "Sundorgon, Gaibandha",
-      title: "Bachelor of Social Science (BSS)",
+      year: '2024 - Present',
+      institution: 'Dharmapur Abdul Jabbar Collage',
+      location: 'Sundorgon, Gaibandha',
+      title: 'Bachelor of Social Science (BSS)',
       description:
-        "Sonjoy Kumar successfully enrolled Bachelor Degree of Social Science is a National University of Bangladesh.",
+        'Sonjoy Kumar successfully enrolled Bachelor Degree of Social Science is a National University of Bangladesh.',
     },
     {
-      year: "2022 - 2023",
-      institution: "Mauzamalibari Technical Collage",
-      location: "Gaibandha",
-      title: "Higher Secondary School Certificate (HSC)",
+      year: '2022 - 2023',
+      institution: 'Mauzamalibari Technical Collage',
+      location: 'Gaibandha',
+      title: 'Higher Secondary School Certificate (HSC)',
       description:
-        "My (HSC) Higher Secondary Certificate, completed in 2023 from a reputed institution.",
+        'My (HSC) Higher Secondary Certificate, completed in 2023 from a reputed institution.',
     },
     {
-      year: "2018 - 2019",
-      institution: "Chhaparhati S. C. high school",
-      location: "Sundorgon, Gaibandha",
-      title: "Secondary School Certificate (SSC),",
+      year: '2018 - 2019',
+      institution: 'Chhaparhati S. C. high school',
+      location: 'Sundorgon, Gaibandha',
+      title: 'Secondary School Certificate (SSC),',
       description:
-        "My (SSC) Secondary School Certificate, completed in 2021 from a reputed institution.",
+        'My (SSC) Secondary School Certificate, completed in 2021 from a reputed institution.',
     },
   ],
   // experience: [

@@ -1,15 +1,13 @@
-import React from "react";
-import img4 from "../../assets/images/r1.png";
 import { motion } from "framer-motion";
-
+import img4 from "../../assets/images/r1.png";
 
 function About() {
   return (
-    <div id="about" className="px-6 md:px-28 bg-[#1C2439]">
+    <div id="about" className="bg-[#1C2439] px-6 md:px-0">
       <div className="py-10">
         <div className="heading">
           <motion.h1
-            className="text-center text-white font-inter font-semibold text-3xl md:text-4xl"
+            className="text-center font-inter text-3xl font-semibold text-white md:text-4xl"
             initial={{ opacity: 0, y: -50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
@@ -18,7 +16,7 @@ function About() {
           </motion.h1>
         </div>
         <motion.div
-          className="profile flex justify-center items-center mt-6"
+          className="profile mt-6 flex items-center justify-center"
           initial={{ opacity: 0, y: -40 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.2 }}
@@ -26,16 +24,16 @@ function About() {
           <img
             src={img4}
             alt="img"
-            className="rounded-full h-48 w-48 md:h-72 md:w-72 object-contain border border-[#00ABF1] bg-[#212b448d] hover:cursor-pointer hover:border-2 hover:scale-105 transition-all duration-300 opacity-80 hover:opacity-90"
+            className="h-48 w-48 rounded-full border border-[#00ABF1] bg-[#212b448d] object-contain opacity-80 transition-all duration-300 hover:scale-105 hover:cursor-pointer hover:border-2 hover:opacity-90 md:h-72 md:w-72"
           />
         </motion.div>
         <motion.div
-          className="about-summary mt-5 flex justify-center items-center"
+          className="about-summary mt-5 flex items-center justify-center"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.5 }}
         >
-          <p className="text-gray-300 text-base text-center leading-relaxed max-w-6xl">
+          <p className="max-w-6xl text-center text-base leading-relaxed text-gray-300">
             I'm Sonjoy, a Front-End Web Developer passionate about crafting
             visually appealing, responsive, and user-friendly websites and
             applications. With extensive experience in modern front-end

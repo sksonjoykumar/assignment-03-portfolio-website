@@ -1,5 +1,3 @@
-import React from 'react'
-
 function SkillBar({ skill, icon }) {
   return (
     <div className="mb-4 hover:scale-105 transition-all duration-500 cursor-pointer flex items-center gap-3">
@@ -9,4 +7,4 @@ function SkillBar({ skill, icon }) {
   );
 }
 
-export default SkillBar
+export default SkillBar;

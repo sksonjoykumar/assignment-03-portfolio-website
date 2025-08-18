@@ -1,31 +1,30 @@
-import React from "react";
-import SocialMedia from "../../components/social-media/SocialMedia";
-import { toast } from "react-toastify";
-import { motion } from "framer-motion";
+import { motion } from 'framer-motion';
+import { toast } from 'react-toastify';
+import SocialMedia from '../../components/social-media/SocialMedia';
 
 function Contact() {
   // onSubmit function
-  const onSubmit = async (event) => {
+  const onSubmit = async event => {
     event.preventDefault();
     const form = event.target; // Get the form element
     const formData = new FormData(form);
 
-    formData.append("access_key", "47a51157-b6da-4653-8851-bd8e8dad0d11");
+    formData.append('access_key', '47a51157-b6da-4653-8851-bd8e8dad0d11');
 
     const object = Object.fromEntries(formData);
     const json = JSON.stringify(object);
 
-    const res = await fetch("https://api.web3forms.com/submit", {
-      method: "POST",
+    const res = await fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
       headers: {
-        "Content-Type": "application/json",
-        Accept: "application/json",
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
       },
       body: json,
-    }).then((res) => res.json());
+    }).then(res => res.json());
 
     if (res.success) {
-      toast.success("Successfully Submitted!");
+      toast.success('Successfully Submitted!');
       form.reset(); // Reset the form fields after successful submission
     }
   };
