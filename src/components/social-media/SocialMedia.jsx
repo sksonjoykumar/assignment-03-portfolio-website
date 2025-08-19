@@ -1,13 +1,12 @@
-import React from "react";
-import { FaFacebook, FaLinkedin, FaGithub, FaInstagram } from "react-icons/fa";
+import { FaFacebook, FaGithub, FaInstagram, FaLinkedin } from "react-icons/fa";
 import { FaXTwitter } from "react-icons/fa6";
 
 function SocialMedia() {
   return (
     <div>
       <div className="social mt-5">
-        <ul className="flex gap-3 justify-center items-center md:justify-start md:items-start">
-          <li className="border border-gray-400 p-1.5 rounded-sm hover:scale-105 transition-all duration-200">
+        <ul className="flex items-center justify-center gap-3 md:items-start md:justify-start">
+          <li className="rounded-sm border border-gray-400 p-1.5 transition-all duration-200 hover:scale-105 dark:border-[#00ABF1]">
             <a
               href="https://www.linkedin.com/in/sonjoy-kumar-337126255/"
               target="_blank"
@@ -16,7 +15,7 @@ function SocialMedia() {
               <FaLinkedin color="#0077B5" size="25" />
             </a>
           </li>
-          <li className="border border-gray-400 p-1.5 rounded-sm hover:scale-105 transition-all duration-200">
+          <li className="rounded-sm border border-gray-400 p-1.5 transition-all duration-200 hover:scale-105 dark:border-[#00ABF1]">
             <a
               href="https://github.com/sksonjoykumar"
               target="_blank"
@@ -25,7 +24,7 @@ function SocialMedia() {
               <FaGithub size="25" />
             </a>
           </li>
-          <li className="border border-gray-400 p-1.5 rounded-sm hover:scale-105 transition-all duration-200">
+          <li className="rounded-sm border border-gray-400 p-1.5 transition-all duration-200 hover:scale-105 dark:border-[#00ABF1]">
             <a
               href="https://www.facebook.com/sksonjoykumar111"
               target="_blank"
@@ -34,7 +33,7 @@ function SocialMedia() {
               <FaFacebook color="#1877F2" size="25" />
             </a>
           </li>
-          <li className="border border-gray-400 p-1.5 rounded-sm hover:scale-105 transition-all duration-200">
+          <li className="rounded-sm border border-gray-400 p-1.5 transition-all duration-200 hover:scale-105 dark:border-[#00ABF1]">
             <a
               href="https://www.instagram.com/sksonjoykumar111/"
               target="_blank"
@@ -44,7 +43,7 @@ function SocialMedia() {
             </a>
           </li>
 
-          <li className="border border-gray-400 p-1.5 rounded-sm hover:scale-105 transition-all duration-200">
+          <li className="rounded-sm border border-gray-400 p-1.5 transition-all duration-200 hover:scale-105 dark:border-[#00ABF1]">
             <a
               href="https://twitter.com/sksonjoykumar"
               target="_blank"

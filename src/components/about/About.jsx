@@ -3,16 +3,19 @@ import img4 from "../../assets/images/r1.png";
 
 function About() {
   return (
-    <div id="about" className="bg-[#1C2439] px-6 md:px-0">
+    <div
+      id="about"
+      className="bg-white px-6 text-gray-900 dark:bg-[#1C2439] dark:text-white md:px-0"
+    >
       <div className="py-10">
         <div className="heading">
           <motion.h1
-            className="text-center font-inter text-3xl font-semibold text-white md:text-4xl"
+            className="text-center font-inter text-3xl font-semibold text-[#00ABF1] dark:text-white md:text-4xl"
             initial={{ opacity: 0, y: -50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
           >
-            About <span className="text-[#00ABF1]">Me</span>
+            About <span className="text-gray-900 dark:text-[#00ABF1]">Me</span>
           </motion.h1>
         </div>
         <motion.div
@@ -24,7 +27,7 @@ function About() {
           <img
             src={img4}
             alt="img"
-            className="h-48 w-48 rounded-full border border-[#00ABF1] bg-[#212b448d] object-contain opacity-80 transition-all duration-300 hover:scale-105 hover:cursor-pointer hover:border-2 hover:opacity-90 md:h-72 md:w-72"
+            className="h-48 w-48 rounded-full border border-[#00ABF1] bg-gray-100 object-contain opacity-80 transition-all duration-300 hover:scale-105 hover:cursor-pointer hover:border-2 hover:opacity-90 dark:bg-[#212b448d] md:h-72 md:w-72"
           />
         </motion.div>
         <motion.div
@@ -33,7 +36,7 @@ function About() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, delay: 0.5 }}
         >
-          <p className="max-w-6xl text-center text-base leading-relaxed text-gray-300">
+          <p className="max-w-6xl text-center text-base leading-relaxed text-gray-600 dark:text-gray-300">
             I'm Sonjoy, a Front-End Web Developer passionate about crafting
             visually appealing, responsive, and user-friendly websites and
             applications. With extensive experience in modern front-end

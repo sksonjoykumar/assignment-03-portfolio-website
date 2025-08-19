@@ -1,10 +1,10 @@
 import About from "./components/about/About";
 import Banner from "./components/banner/Banner";
+import Contact from "./components/contact/Contact";
 import Navbar from "./components/navbar/Navbar";
 import Projects from "./components/projects/Projects";
-import Contact from "./pages/contact/Contact";
-import MyJourney from "./pages/my-journey/MyJourney";
-import Skills from "./pages/skills/Skills";
+import Skills from "./components/projects/skills/Skills";
+import MyJourney from "./components/social-media/my-journey/MyJourney";
 
 function App() {
   return (

@@ -1,15 +1,15 @@
-import { motion } from 'framer-motion';
-import img1 from '../../assets/images/pic-1.png';
-import SocialMedia from '../social-media/SocialMedia';
-import TextEffect from '../text-effect/TextEffect';
+import { motion } from "framer-motion";
+import img1 from "../../assets/images/pic-1.png";
+import SocialMedia from "../social-media/SocialMedia";
+import TextEffect from "../text-effect/TextEffect";
 
 function Banner() {
   return (
-    <div className="w-full text-white bg-[#171D32] px-6 lg:px-24">
-      <div className=" flex justify-between md:mx-10  pt-10">
-        <div className="lg:w-2/3 my-5 text-center sm:text-center md:text-left">
+    <div className="w-full bg-white px-6 text-gray-900 dark:bg-[#171D32] dark:text-white lg:px-24">
+      <div className="flex justify-between pt-10 md:mx-10">
+        <div className="my-5 text-center sm:text-center md:text-left lg:w-2/3">
           <motion.h1
-            className="text-4xl md:text-7xl font-bold font-kaushan text-[#FF014F]"
+            className="font-kaushan text-4xl font-bold text-[#FF014F] md:text-7xl"
             initial={{ opacity: 0, y: -50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
@@ -17,15 +17,15 @@ function Banner() {
             <TextEffect texts={["Hi I'm Sonjoy"]} />
           </motion.h1>
           <motion.h3
-            className=" text-3xl mt-5 text-[#00ABF1] font-semibold"
+            className="mt-5 text-3xl font-semibold text-[#00ABF1]"
             initial={{ opacity: 0, y: -50 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.6 }}
           >
-            <TextEffect texts={['FrontEnd Developer!']} />
+            <TextEffect texts={["FrontEnd Developer!"]} />
           </motion.h3>
           <motion.p
-            className="mt-4 text-base text-gray-300 max-w-xl"
+            className="mt-4 max-w-xl text-base text-gray-800 dark:text-gray-300"
             initial={{ opacity: 0, x: -20 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.9 }}
@@ -36,7 +36,7 @@ function Banner() {
           </motion.p>
           <motion.button
             type="button"
-            className=" border-none outline-none mt-10 border mb-2 bg-[#00ABF1] rounded-3xl text-white text-base hover:opacity-85 duration-300 py-1.5 px-6 hover:scale-105 transition-all font-inter "
+            className="mb-2 mt-10 rounded-3xl border border-none bg-[#00ABF1] px-6 py-1.5 font-inter text-base text-white outline-none transition-all duration-300 hover:scale-105 hover:opacity-85"
             initial={{ opacity: 0, y: -10 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.7 }}
@@ -51,14 +51,15 @@ function Banner() {
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.5, delay: 0.95 }}
           >
+            {/* SocialMedia Component */}
             <SocialMedia />
           </motion.div>
         </div>
-        <div className=" md:w-2/4">
+        <div className="md:w-2/4">
           <img
             src={img1}
             alt="images"
-            className="object-cover w-[600px] h-[440px]  hidden md:block opacity-70"
+            className="hidden h-[440px] w-[600px] object-cover opacity-90 backdrop-blur-md hover:backdrop-blur-none dark:opacity-70 md:block"
           />
         </div>
       </div>
