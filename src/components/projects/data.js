@@ -31,7 +31,7 @@ export const data = [
     demo: "https://buying-ecommerce-app.vercel.app/",
 
     sourceCode:
-      "https://github.com/sksonjoykumar/nextjs-fullstack-ecommerce-app",
+      "https://github.com/sksonjoykumar/nextjs-fullstack-ecommerce-app/tree/main/client",
   },
   {
     id: 2,
@@ -50,7 +50,7 @@ export const data = [
     demo: "https://admin-buying-ecommerce-app.vercel.app/",
 
     sourceCode:
-      "https://github.com/sksonjoykumar/nextjs-fullstack-ecommerce-app",
+      "https://github.com/sksonjoykumar/nextjs-fullstack-ecommerce-app/tree/main/admin",
   },
   {
     id: 3,
