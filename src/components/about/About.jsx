@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import img4 from "../../assets/images/r1.png";
+import img2 from "../../assets/images/sonjoy-g (1).png";
 
 function About() {
   return (
@@ -25,9 +25,9 @@ function About() {
           transition={{ duration: 0.5, delay: 0.2 }}
         >
           <img
-            src={img4}
+            src={img2}
             alt="img"
-            className="h-48 w-48 rounded-full border border-[#00ABF1] bg-gray-100 object-contain opacity-80 transition-all duration-300 hover:scale-105 hover:cursor-pointer hover:border-2 hover:opacity-90 dark:bg-[#212b448d] md:h-72 md:w-72"
+            className="h-48 w-48 border-[#00ABF1] bg-gray-100 object-contain opacity-80 transition-all duration-300 hover:scale-105 hover:cursor-pointer hover:border rounded-sm hover:opacity-90 dark:bg-[#212b448d] md:h-72 md:w-72"
           />
         </motion.div>
         <motion.div
